@@ -1,10 +1,12 @@
+using System.Reflection;
 using InvoiceManager.Data;
 using InvoiceManager.Mappings;
 using InvoiceManager.Services;
 using InvoiceManager.Services.Interfaces;
+using FluentValidation;
+using FluentValidation.AspNetCore;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.OpenApi.Models;
-using System.Reflection;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -13,6 +15,9 @@ var connectionString = builder.Configuration.GetConnectionString("DefaultConnect
 builder.Services.AddDbContext<InvoiceDbContext>(options =>
     options.UseSqlServer(connectionString)
 );
+
+builder.Services.AddValidatorsFromAssemblyContaining<Program>();
+
 
 builder.Services.AddControllers();
 
@@ -46,6 +51,8 @@ builder.Services.AddSwaggerGen(options =>
 
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IInvoicerService, InvoicerService>();
+
+builder.Services.AddFluentValidationAutoValidation();
 
 builder.Services.AddAutoMapper(typeof(MappingProfile));
 

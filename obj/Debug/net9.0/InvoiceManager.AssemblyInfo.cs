@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InvoiceManager")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+28f483f91522630931f6de9894aae430264c9668")]
 [assembly: System.Reflection.AssemblyProductAttribute("InvoiceManager")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InvoiceManager")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
