@@ -1,0 +1,357 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\InvoiceManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:models\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\models\\invoicerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:models\\invoicerow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\data\\invoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:data\\invoicedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\invoicedto\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\invoicedto\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\userdto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\userdto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:services\\interfaces\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:services\\interfaces\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\validators\\changepasswordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:validators\\changepasswordvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\validators\\updateprofilevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:validators\\updateprofilevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:validators\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:validators\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\userdto\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\userdto\\changepasswordrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\userdto\\updateprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\userdto\\updateprofilerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\userdto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\userdto\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|d:\\invoicemanager\\dto\\userdto\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C709E08D-17F7-4073-9AE3-4068C85C10C3}|InvoiceManager.csproj|solutionrelative:dto\\userdto\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InvoiceRow.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Models\\InvoiceRow.cs",
+              "RelativeDocumentMoniker": "Models\\InvoiceRow.cs",
+              "ToolTip": "D:\\InvoiceManager\\Models\\InvoiceRow.cs",
+              "RelativeToolTip": "Models\\InvoiceRow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:14:14.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Models\\Invoice.cs",
+              "RelativeDocumentMoniker": "Models\\Invoice.cs",
+              "ToolTip": "D:\\InvoiceManager\\Models\\Invoice.cs",
+              "RelativeToolTip": "Models\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:14:50.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvoiceDbContext.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Data\\InvoiceDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\InvoiceDbContext.cs",
+              "ToolTip": "D:\\InvoiceManager\\Data\\InvoiceDbContext.cs",
+              "RelativeToolTip": "Data\\InvoiceDbContext.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswFsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:23:46.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Services\\UserService.cs",
+              "ToolTip": "D:\\InvoiceManager\\Services\\UserService.cs",
+              "RelativeToolTip": "Services\\UserService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:21:56.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceDto.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\InvoiceDTO\\InvoiceDto.cs",
+              "RelativeDocumentMoniker": "DTO\\InvoiceDTO\\InvoiceDto.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\InvoiceDTO\\InvoiceDto.cs",
+              "RelativeToolTip": "DTO\\InvoiceDTO\\InvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:15:45.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\InvoiceManager\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:36:25.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "D:\\InvoiceManager\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-26T16:05:00.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Mappings\\MappingProfile.cs",
+              "ToolTip": "D:\\InvoiceManager\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:39:03.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\UserDTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO\\UserDto.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\UserDTO\\UserDto.cs",
+              "RelativeToolTip": "DTO\\UserDTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:42:17.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Services\\CustomerService.cs",
+              "ToolTip": "D:\\InvoiceManager\\Services\\CustomerService.cs",
+              "RelativeToolTip": "Services\\CustomerService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:43:07.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Services\\Interfaces\\IUserService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IUserService.cs",
+              "ToolTip": "D:\\InvoiceManager\\Services\\Interfaces\\IUserService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:21:07.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChangePasswordValidator.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Validators\\ChangePasswordValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\ChangePasswordValidator.cs",
+              "ToolTip": "D:\\InvoiceManager\\Validators\\ChangePasswordValidator.cs",
+              "RelativeToolTip": "Validators\\ChangePasswordValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:18:35.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\InvoiceManager\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:08:47.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\ICustomerService.cs",
+              "ToolTip": "D:\\InvoiceManager\\Services\\Interfaces\\ICustomerService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:43:11.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateProfileValidator.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Validators\\UpdateProfileValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\UpdateProfileValidator.cs",
+              "ToolTip": "D:\\InvoiceManager\\Validators\\UpdateProfileValidator.cs",
+              "RelativeToolTip": "Validators\\UpdateProfileValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:17:46.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Validators\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\LoginValidator.cs",
+              "ToolTip": "D:\\InvoiceManager\\Validators\\LoginValidator.cs",
+              "RelativeToolTip": "Validators\\LoginValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:17:06.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\Validators\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\RegisterValidator.cs",
+              "ToolTip": "D:\\InvoiceManager\\Validators\\RegisterValidator.cs",
+              "RelativeToolTip": "Validators\\RegisterValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:16:18.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ChangePasswordRequest.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\UserDTO\\ChangePasswordRequest.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO\\ChangePasswordRequest.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\UserDTO\\ChangePasswordRequest.cs",
+              "RelativeToolTip": "DTO\\UserDTO\\ChangePasswordRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:15:10.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateProfileRequest.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\UserDTO\\UpdateProfileRequest.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO\\UpdateProfileRequest.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\UserDTO\\UpdateProfileRequest.cs",
+              "RelativeToolTip": "DTO\\UserDTO\\UpdateProfileRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:14:30.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\UserDTO\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO\\LoginRequest.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\UserDTO\\LoginRequest.cs",
+              "RelativeToolTip": "DTO\\UserDTO\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:13:00.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\InvoiceManager\\DTO\\UserDTO\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "DTO\\UserDTO\\RegisterRequest.cs",
+              "ToolTip": "D:\\InvoiceManager\\DTO\\UserDTO\\RegisterRequest.cs",
+              "RelativeToolTip": "DTO\\UserDTO\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T10:11:52.838Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

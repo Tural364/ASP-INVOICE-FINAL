@@ -51,6 +51,7 @@ builder.Services.AddSwaggerGen(options =>
 
 builder.Services.AddScoped<ICustomerService, CustomerService>();
 builder.Services.AddScoped<IInvoicerService, InvoicerService>();
+builder.Services.AddScoped<IUserService, UserService>();
 
 builder.Services.AddFluentValidationAutoValidation();
 

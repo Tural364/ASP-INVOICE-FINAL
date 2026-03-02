@@ -96,7 +96,7 @@ namespace InvoiceManager.Migrations
                         .HasPrecision(18, 2)
                         .HasColumnType("decimal(18,2)");
 
-                    b.Property<DateTimeOffset>("UpdatedAt")
+                    b.Property<DateTimeOffset?>("UpdatedAt")
                         .HasColumnType("datetimeoffset");
 
                     b.HasKey("Id");
@@ -115,6 +115,9 @@ namespace InvoiceManager.Migrations
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
                     b.Property<int>("InvoiceId")
+                        .HasColumnType("int");
+
+                    b.Property<int?>("InvoiceId1")
                         .HasColumnType("int");
 
                     b.Property<decimal>("Quantity")
@@ -138,7 +141,50 @@ namespace InvoiceManager.Migrations
 
                     b.HasIndex("InvoiceId");
 
+                    b.HasIndex("InvoiceId1");
+
                     b.ToTable("InvoicesRows");
+                });
+
+            modelBuilder.Entity("InvoiceManager.Models.User", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Address")
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<DateTimeOffset>("CreatedAt")
+                        .HasColumnType("datetimeoffset");
+
+                    b.Property<string>("Email")
+                        .IsRequired()
+                        .HasMaxLength(256)
+                        .HasColumnType("nvarchar(256)");
+
+                    b.Property<string>("Name")
+                        .IsRequired()
+                        .HasMaxLength(200)
+                        .HasColumnType("nvarchar(200)");
+
+                    b.Property<string>("Password")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("PhoneNumber")
+                        .HasMaxLength(15)
+                        .HasColumnType("nvarchar(15)");
+
+                    b.Property<DateTimeOffset>("UpdatedAt")
+                        .HasColumnType("datetimeoffset");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("Users");
                 });
 
             modelBuilder.Entity("InvoiceManager.Models.Invoice", b =>
@@ -153,10 +199,14 @@ namespace InvoiceManager.Migrations
             modelBuilder.Entity("InvoiceManager.Models.InvoiceRow", b =>
                 {
                     b.HasOne("InvoiceManager.Models.Invoice", null)
-                        .WithMany("Rows")
+                        .WithMany()
                         .HasForeignKey("InvoiceId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
+
+                    b.HasOne("InvoiceManager.Models.Invoice", null)
+                        .WithMany("Rows")
+                        .HasForeignKey("InvoiceId1");
                 });
 
             modelBuilder.Entity("InvoiceManager.Models.Invoice", b =>

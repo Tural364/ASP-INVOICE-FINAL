@@ -10,6 +10,9 @@ D:\InvoiceManager\bin\Debug\net9.0\AutoMapper.dll
 D:\InvoiceManager\bin\Debug\net9.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
 D:\InvoiceManager\bin\Debug\net9.0\Azure.Core.dll
 D:\InvoiceManager\bin\Debug\net9.0\Azure.Identity.dll
+D:\InvoiceManager\bin\Debug\net9.0\FluentValidation.dll
+D:\InvoiceManager\bin\Debug\net9.0\FluentValidation.AspNetCore.dll
+D:\InvoiceManager\bin\Debug\net9.0\FluentValidation.DependencyInjectionExtensions.dll
 D:\InvoiceManager\bin\Debug\net9.0\Humanizer.dll
 D:\InvoiceManager\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
 D:\InvoiceManager\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
@@ -153,6 +156,7 @@ D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.AssemblyInfo.cs
 D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.csproj.CoreCompileInputs.cache
 D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.MvcApplicationPartsAssemblyInfo.cs
 D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.MvcApplicationPartsAssemblyInfo.cache
+D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.sourcelink.json
 D:\InvoiceManager\obj\Debug\net9.0\rjimswa.dswa.cache.json
 D:\InvoiceManager\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
 D:\InvoiceManager\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
@@ -168,4 +172,3 @@ D:\InvoiceManager\obj\Debug\net9.0\refint\InvoiceManager.dll
 D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.pdb
 D:\InvoiceManager\obj\Debug\net9.0\InvoiceManager.genruntimeconfig.cache
 D:\InvoiceManager\obj\Debug\net9.0\ref\InvoiceManager.dll
-D:\InvoiceManager\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
