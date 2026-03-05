@@ -1,8 +1,10 @@
 ﻿using InvoiceManager.Common;
+using InvoiceManager.Data;
 using InvoiceManager.DTO.InvoiceDTO;
 using InvoiceManager.Services;
 using InvoiceManager.Services.Interfaces;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
 
 namespace InvoiceManager.Controllers;
 
@@ -59,14 +61,12 @@ public class InvoicesController : ControllerBase
     [ProducesResponseType(StatusCodes.Status404NotFound)]
     public async Task<ActionResult<ApiResponse<InvoiceDto>>> Update(int id, [FromBody] UpdateInvoiceDto updateDto)
     {
-        if (!ModelState.IsValid)
-            return BadRequest(ApiResponse<InvoiceDto>.ErrorResponse("Invalid request data"));
+        var result = await _invoiceService.UpdateInvoiceAsync(id, updateDto);
 
-        var updatedInvoice = await _invoiceService.UpdateInvoiceAsync(id, updateDto);
-        if (updatedInvoice is null)
-            return NotFound(ApiResponse<InvoiceDto>.ErrorResponse($"Invoice with ID {id} not found or already sent"));
+        if (result == null)
+            return NotFound();
 
-        return Ok(ApiResponse<InvoiceDto>.SuccessResponse(updatedInvoice, "Invoice updated successfully"));
+        return Ok(result);
     }
 
     [HttpPatch("{id}/status")]
@@ -80,7 +80,7 @@ public class InvoicesController : ControllerBase
             return NotFound(ApiResponse<object>.ErrorResponse($"Invoice with ID {id} not found"));
 
         var updatedInvoice = await _invoiceService.GetInvoiceByIdAsync(id);
-        return Ok(ApiResponse<InvoiceDto>.SuccessResponse(updatedInvoice, "Invoice status updated successfully"));
+        return Ok(ApiResponse<InvoiceDto>.SuccessResponse(updatedInvoice!, "Invoice status updated successfully"));
     }
 
     [HttpDelete("{id}")]
@@ -92,6 +92,28 @@ public class InvoicesController : ControllerBase
         if (!isDeleted)
             return NotFound(ApiResponse<object>.ErrorResponse($"Invoice with ID {id} not found or already sent"));
 
-        return Ok(ApiResponse<object>.SuccessResponse(null, "Invoice deleted successfully"));
+        return Ok(ApiResponse<object>.SuccessResponse(null!, "Invoice deleted successfully"));
+    }
+
+    [HttpGet("{id}/download/pdf")]
+    public async Task<IActionResult> DownloadPdf(int id)
+    {
+        var invoice = await _invoiceService.GetInvoiceByIdAsync(id);
+
+        if (invoice == null)
+            return NotFound();
+
+        throw new NotImplementedException("Метод генерации PDF не реализован. Необходимо внедрить сервис генерации PDF.");
+    }
+
+    [HttpGet("{id}/download/docx")]
+    public async Task<IActionResult> DownloadDocx(int id)
+    {
+        var invoice = await _invoiceService.GetInvoiceByIdAsync(id);
+
+        if (invoice == null) 
+            return NotFound();
+
+        throw new NotImplementedException("Метод генерации DOCX не реализован. Необходимо внедрить сервис генерации DOCX.");
     }
 }

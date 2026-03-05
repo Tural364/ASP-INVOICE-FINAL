@@ -1,4 +1,5 @@
-﻿using InvoiceManager.Models;
+﻿using InvoiceManager.DTO.InvoiceRowDTO;
+using InvoiceManager.Models;
 
 namespace InvoiceManager.DTO.InvoiceDTO;
 
@@ -8,6 +9,6 @@ public class UpdateInvoiceDto
     public DateTimeOffset EndDate { get; set; }
     public string? Comment { get; set; } = string.Empty;
     public Invoice.InvoiceStatus Status { get; set; }
-    public IEnumerable<InvoiceRow> Rows { get; set; }
-        = new List<InvoiceRow>();
+    public IEnumerable<InvoiceRowDto> Rows { get; set; }
+        = new List<InvoiceRowDto>();
 }

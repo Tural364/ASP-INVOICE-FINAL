@@ -349,6 +349,38 @@
   },
   {
     "ContainingType": "InvoiceManager.Controllers.InvoicesController",
+    "Method": "DownloadDocx",
+    "RelativePath": "api/Invoices/{id}/download/docx",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceManager.Controllers.InvoicesController",
+    "Method": "DownloadPdf",
+    "RelativePath": "api/Invoices/{id}/download/pdf",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceManager.Controllers.InvoicesController",
     "Method": "ChangeStatus",
     "RelativePath": "api/Invoices/{id}/status",
     "HttpMethod": "PATCH",
@@ -386,6 +418,54 @@
         "StatusCode": 404
       }
     ]
+  },
+  {
+    "ContainingType": "InvoiceManager.Controllers.ReportsController",
+    "Method": "GetCustomerReport",
+    "RelativePath": "api/Reports/customers",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "InvoiceManager.DTO.ReportDTO.ReportFilterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceManager.Controllers.ReportsController",
+    "Method": "GetInvoiceStatusReport",
+    "RelativePath": "api/Reports/invoices/status",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "InvoiceManager.DTO.ReportDTO.ReportFilterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "InvoiceManager.Controllers.ReportsController",
+    "Method": "GetServiceReport",
+    "RelativePath": "api/Reports/services",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "filter",
+        "Type": "InvoiceManager.DTO.ReportDTO.ReportFilterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   },
   {
     "ContainingType": "InvoiceManager.Controllers.UserController",

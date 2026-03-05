@@ -112,7 +112,7 @@ public class CustomersController : ControllerBase
 
         return Ok(
             ApiResponse<object>
-                .SuccessResponse(null, "Customer deleted successfully")
+                .SuccessResponse(null!, "Customer deleted successfully")
         );
     }
 }

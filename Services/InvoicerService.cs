@@ -36,21 +36,47 @@ public class InvoicerService : IInvoicerService
 
     public async Task<InvoiceDto?> UpdateInvoiceAsync(int id, UpdateInvoiceDto dto)
     {
-        var invoice = await _context
-                            .Invoices
-                            .FindAsync(id);
+        var invoice = await _context.Invoices
+            .Include(x => x.Rows)
+            .FirstOrDefaultAsync(x => x.Id == id);
 
-        if (invoice is null) 
+        if (invoice == null)
             return null;
 
         if (invoice.Status != Invoice.InvoiceStatus.Created)
-            return null;
+            throw new Exception("Only not sent invoices can be edited");
 
-        _mapper.Map(dto, invoice);
+        invoice.StartDate = dto.StartDate;
+        invoice.EndDate = dto.EndDate;
+        invoice.Comment = dto.Comment;
+        invoice.Status = dto.Status;
         invoice.UpdatedAt = DateTimeOffset.UtcNow;
 
+        _context.InvoicesRows.RemoveRange(invoice.Rows);
+
+        invoice.Rows = dto.Rows.Select(x => new InvoiceRow
+        {
+            Service = x.Service,
+            Quantity = x.Quantity,
+            Rate = x.Rate,
+            Sum = x.Quantity * x.Rate
+        }).ToList();
+
+        invoice.TotalSum = invoice.Rows.Sum(x => x.Sum);
+
         await _context.SaveChangesAsync();
-        return _mapper.Map<InvoiceDto>(invoice);
+
+        return new InvoiceDto
+        {
+            Id = invoice.Id,
+            CustomerId = invoice.CustomerId,
+            StartDate = invoice.StartDate,
+            EndDate = invoice.EndDate,
+            Comment = invoice.Comment,
+            Status = invoice.Status,
+            TotalSum = invoice.TotalSum,
+            Rows = invoice.Rows
+        };
     }
 
     public async Task<bool> DeleteInvoiceAsync(int id)
